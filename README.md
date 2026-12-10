@@ -1,6 +1,6 @@
 # E-Commerce Performance & Margin Dashboard Suite
 
-Interactive multi-dashboard Tableau project (**1200x800**, *Entire View*) designed to analyze e-commerce sales, profitability, margins, discounts, and customer behavior across product categories and segments.
+Interactive multi-dashboard Tableau project designed to analyze e-commerce sales, profitability, margins, discounts, and customer behavior across product categories and segments.
 
 ## Tableau Public & Files
 - **Live Dashboard:** <https://public.tableau.com/views/E-CommercePerformanceMarginDashboardSuite/CustomerOverview?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link>
