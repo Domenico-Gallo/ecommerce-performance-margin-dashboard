@@ -4,6 +4,7 @@ Interactive multi-dashboard Tableau project designed to analyze e-commerce sales
 
 ## Tableau Public & Files
 - **Live Dashboard:** <https://public.tableau.com/views/E-CommercePerformanceMarginDashboardSuite/CustomerOverview?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link>
+- - **Analytical Report:** [Read the Full Analytical Report](REPORT.md)
 - **Workbook:** `E-Commerce Performance & Margin Dashboard Suite.twbx`
 - **Data Note:** The raw dataset exceeds GitHub's 25 MB upload limit and is therefore excluded from the repository; the full dataset is embedded within the published Tableau Public workbook.
 
